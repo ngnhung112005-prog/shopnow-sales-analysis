@@ -14,5 +14,5 @@ Phân tích tình hình về kinh doanh, hành vi khách hàng, Hiệu quả chi
 - **Giao hàng là vấn đề hệ thống:** 58,8% đơn trễ từ 1 ngày trở lên, cả 4 đơn vị vận chuyển đều trên 50%.
 ## Tài liệu
 - [Báo cáo phân tích](Report_ShopNow.pdf)
-- [Dashboard (PDF)](Dashboard_ShopNow.pdf)  
+- [Dashboard (PDF)](DashBoard_ShopNow.pdf)  
 *File Power BI và dữ liệu gốc không được đăng kèm.*
