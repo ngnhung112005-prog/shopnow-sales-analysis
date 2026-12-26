@@ -3,7 +3,7 @@ Phân tích hoạt động kinh doanh ShopNow (Quý 2/2026)
 **Công cụ:** Power Query, Power BI, DAX  
 **Dữ liệu:** Dữ liệu mô phỏng sàn thương mại điện tử: 1000 đơn hàng, 300 khách hàng, 80 sản phẩm  
 ## Nội dung dashboard
-Phân tích tình hình về kinh doanh, hành vi khách hàng, Hiệu quả chiến dịch marketing, vận chuyển và hoàn hàng
+Phân tích tình hình về kinh doanh, hành vi khách hàng, hiệu quả chiến dịch marketing, vận chuyển và hoàn hàng
 ## Phát hiện chính
 - **Doanh thu giảm do mất đơn, không phải do biên lãi:** từ tháng 4 đến tháng 6, doanh thu giảm 17%, số đơn giảm 15%, trong khi biên lợi nhuận gộp giữ quanh 32–33%.
 - **Nguồn khách mới cạn dần:** 16 khách mới trong tháng 4, 6 khách trong tháng 5 và không có khách mới trong tháng 6.
