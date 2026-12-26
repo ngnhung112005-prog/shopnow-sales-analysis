@@ -15,5 +15,5 @@ Phân tích tình hình về kinh doanh, hành vi khách hàng, hiệu quả chi
 ## Tài liệu
 - [Báo cáo phân tích](Report_ShopNow.pdf)
 - [Dashboard (PDF)](DashBoard_ShopNow.pdf)
-- [Code R tính RFM](RFM.R)
+- [Code R tính RFM](RFM.R)  
 *File Power BI và dữ liệu gốc không được đăng kèm.*
