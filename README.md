@@ -1,6 +1,6 @@
 # shopnow-sales-analysis
 Phân tích hoạt động kinh doanh ShopNow (Quý 2/2026)  
-**Công cụ:** Power Query, Power BI, DAX  
+**Công cụ:** Power Query, Power BI, DAX, R.  
 **Dữ liệu:** Dữ liệu mô phỏng sàn thương mại điện tử: 1000 đơn hàng, 300 khách hàng, 80 sản phẩm  
 ## Nội dung dashboard
 Phân tích tình hình về kinh doanh, hành vi khách hàng, hiệu quả chiến dịch marketing, vận chuyển và hoàn hàng
